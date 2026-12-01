@@ -54,7 +54,7 @@ To keep the memory tools read-only (no `memory_add`), put `"tools_save": false` 
 Kiro's link adds the MCP server alone, which signs in through Kiro (OAuth 2.1 with dynamic client registration).
 
 Everything saved can be seen, downloaded and erased in the Alexein app, under **My memory**. To disconnect, uninstall
-the plugin, or revoke its key (**GitHub Copilot · your computer's name**) under **My memory › Keys**; for a server
+the plugin, or revoke its key (**GitHub Copilot · your computer's name**) under **My memory › Personal keys**; for a server
 added by Kiro's link, disconnect the app in Alexein under **AI assistants**.
 
 ## Help
@@ -69,9 +69,9 @@ The plugin also adds hooks for GitHub Copilot CLI and VS Code (`com.github.copil
 They use the same sign-in as the memory tools (above). If you leave it, it
 opens again at most once a day, three times in all; after **Cancel** it never opens by itself again, and
 `node <plugin>/scripts/alexein_hooks.mjs run copilot sign-in` opens it whenever you like. The key it makes is a
-personal key labelled **GitHub Copilot · your computer's name**, listed under **My memory › Keys**, and kept in
+personal key labelled **GitHub Copilot · your computer's name**, listed under **My memory › Personal keys**, and kept in
 the plugin's data folder (or `~/.alexein/hooks/copilot/`), readable only by you. Instead, a key of your own can go in `ALEXEIN_API_KEY` (a personal
-key from **My memory › Keys**, **Read and write**; or `api_key` in `~/.config/alexein/hooks.json`). It is used
+key from **My memory › Personal keys**, **Read and write**; or `api_key` in `~/.config/alexein/hooks.json`). It is used
 only once Alexein says it is a personal key: a project's key (the one your own app uses) would save your sessions
 to an app user of that project. With a self-hosted `ALEXEIN_API_URL`, the sign-in opens only once
 `ALEXEIN_CONSOLE_URL` names that Alexein's app.
