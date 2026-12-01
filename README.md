@@ -45,13 +45,17 @@ Or open the Command Palette, run **Chat: Install Plugin from Source**, and enter
 
 The plugin signs in once, for the memory tools and the hooks together. The first time a session starts, your browser
 opens Alexein's sign-in. Sign in (or create a free account at [memory.alexein.ai](https://memory.alexein.ai)) and
-select **Allow**; nothing is copied or pasted. If the memory tools started before you finished, restart `alexein-ai`
-(`/mcp` in Copilot CLI, **MCP: List Servers** in VS Code), or start a new session.
+select **Allow**; nothing is copied or pasted. Until then the `alexein-ai` server offers one tool, `alexein_sign_in`, which opens the
+sign-in again; once you allow it, the memory tools appear by themselves. The same sign-in turns on recall and saving
+your sessions (below), as the sign-in page says; `ALEXEIN_CAPTURE=false` keeps recall and saves no session.
+To keep the memory tools read-only (no `memory_add`), put `"tools_save": false` in `~/.config/alexein/hooks.json`
+(or set `ALEXEIN_TOOLS_SAVE=false`).
 
 Kiro's link adds the MCP server alone, which signs in through Kiro (OAuth 2.1 with dynamic client registration).
 
 Everything saved can be seen, downloaded and erased in the Alexein app, under **My memory**. To disconnect, uninstall
-the plugin, or disconnect the app in Alexein under **AI assistants**.
+the plugin, or revoke its key (**GitHub Copilot · your computer's name**) under **My memory › Keys**; for a server
+added by Kiro's link, disconnect the app in Alexein under **AI assistants**.
 
 ## Help
 
