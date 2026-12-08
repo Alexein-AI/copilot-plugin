@@ -78,6 +78,9 @@ to an app user of that project. With a self-hosted `ALEXEIN_API_URL`, the sign-i
 
 Signed in, or with a key:
 
+- **Profile.** Each session starts with what your memory always holds about you: how you asked to be helped,
+  how you write, what you taught an assistant, and what is true now, up to about 2,000 tokens. It waits at most
+  2 seconds, and it is free on every plan. `ALEXEIN_SESSION_PROFILE=0` turns it off.
 - **Recall.** The first message of each session is looked up in your memory and the best matches are added as
   context, with the first tool the agent runs (Copilot's prompt hook can't add context). A later message that turns to a new topic is looked up too, with the next tool result, and a reply that ends by asking you something memory may hold is sent back once, so the agent looks first. Each adds only what bears on what was asked, at most about 600 tokens, waits at most 2.5 seconds, and counts as one retrieval on your plan.
 - **Saving sessions.** What you ask and the agent's final replies are saved to your memory, with the names of files
