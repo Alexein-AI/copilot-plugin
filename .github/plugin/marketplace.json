@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Alexein AI plugins for GitHub Copilot",
-    "version": "1.3.2"
+    "version": "1.4.0"
   },
   "plugins": [
     {
       "name": "alexein-ai",
       "description": "Memory layer for your AI agents, your apps, and you. Shared across Copilot and your other AI tools.",
-      "version": "1.3.2",
+      "version": "1.4.0",
       "source": "./"
     }
   ]
